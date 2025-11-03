@@ -6,6 +6,7 @@ import Home from './pages/Home/Home';
 import Menu from './pages/Menu/Menu';
 import About from './pages/About/About';
 import RegisterPage from './pages/Register/RegisterPage';
+import LoginPage from './pages/Login/LoginPage';
 import './App.css';
 
 function App() {
@@ -15,11 +16,14 @@ function App() {
         <Header />
         <main className="main-content">
           <Routes>
-            {/*<Route path="/" element={<RegisterPage />} />*/}
-            {/*<Route path="/home" element={<Home />} />*/}
-            {/*<Route path="/menu" element={<Menu />} />*/}
-            {/*<Route path="/about" element={<About />} />*/}
-            {<Route path="/register" element={<RegisterPage />} />}
+            <Route path="/" element={<LoginPage />} />
+            {/* <Route path="/home" element={<Home />} /> */}
+            <Route path="/home" element={<Home />} />
+            <Route path="/menu" element={<Menu />} />
+            <Route path="/about" element={<About />} />
+            {/* <Route path="/register" element={<RegisterPage />} /> */}
+            <Route path="/register" element={<RegisterPage />} />
+            <Route path="/login" element={<LoginPage />} />
           </Routes>
         </main>
         <Footer />

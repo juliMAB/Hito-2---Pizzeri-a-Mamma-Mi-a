@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
 import './Register.css';
 
 const Register = () => {
@@ -141,7 +142,7 @@ const Register = () => {
         </form>
 
         <div className="login-link">
-          <p>¿Ya tienes cuenta? <a href="#login">Inicia sesión</a></p>
+          <p>¿Ya tienes cuenta? <Link to="/login">Inicia sesión</Link></p>
         </div>
       </div>
     </div>

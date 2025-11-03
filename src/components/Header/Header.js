@@ -21,6 +21,9 @@ const Header = () => {
               <Link to="/about" className="nav-link">Nosotros</Link>
             </li>
             <li>
+              <Link to="/login" className="nav-link">Login</Link>
+            </li>
+            <li>
               <Link to="/register" className="nav-link">Registro</Link>
             </li>
           </ul>
